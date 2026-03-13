@@ -1,0 +1,10 @@
+lib/
+.DS_Store
+
+.ipynb_checkpoints
+*.pyc
+__pycache__/
+pyvenv.cfg
+share
+
+etc/
